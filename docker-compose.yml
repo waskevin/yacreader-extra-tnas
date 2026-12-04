@@ -1,0 +1,8 @@
+services:
+  app:
+    image: yacreader/yacreaderlibraryserver:10.5.1
+    ports:
+      - "8080"
+    volumes:
+      - ./app-data:/config
+    restart: unless-stopped
